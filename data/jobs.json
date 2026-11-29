@@ -3,7 +3,7 @@
     "title": "AI and Innovation Job Scout",
     "focus": "AI and innovation roles in Singapore for business graduates",
     "schedule": "Every day at 6:07 AM, Singapore time",
-    "updated_at": "2026-11-29T06:11:53+08:00",
+    "updated_at": "2026-11-30T06:08:48+08:00",
     "card": {
       "job": "Find new AI and innovation job posts in Singapore each morning and list them here",
       "trigger": "Schedule: every day at 6:07 AM, Singapore time",
@@ -13,6 +13,306 @@
     }
   },
   "jobs": [
+    {
+      "id": "mcf-138ef4577c33b23f5c79799bc63b285a",
+      "title": "Lecturer (Mechatronics & Engineering with IT/AI) | Up till $6000 basic + 1 month completion bonus",
+      "company": "RECRUIT NOW SINGAPORE PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/education-training/lecturer-till-6000-basic-1-month-completion-bonus-recruit-now-singapore-138ef4577c33b23f5c79799bc63b285a",
+      "posted": "2026-11-30",
+      "salary": "S$4,200 to S$6,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "mcf-0cac1adde21ea31e240c69e6fc6295f7",
+      "title": "Chief Information Officer (CIO) & Head of AI Governance – Semiconductor Engineering",
+      "company": "SVENTL ASIA PACIFIC PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/consulting/chief-information-officer-head-ai-governance-%E2%80%93-semiconductor-engineering-sventl-asia-pacific-0cac1adde21ea31e240c69e6fc6295f7",
+      "posted": "2026-11-29",
+      "salary": "S$8,000 to S$15,800 a month",
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "mcf-3bca0d874e51f33a6731e3757d09d3b3",
+      "title": "AI Cloud Platform Engineer",
+      "company": "RANDSTAD PTE. LIMITED",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-cloud-platform-engineer-randstad-3bca0d874e51f33a6731e3757d09d3b3",
+      "posted": "2026-11-29",
+      "salary": "S$10,000 to S$20,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "mcf-d47fbd3dc30c29b13d2d747389dbdb22",
+      "title": "Senior Data Scientist",
+      "company": "PAN-UNITED TECHNOLOGIES PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-data-scientist-pan-united-technologies-d47fbd3dc30c29b13d2d747389dbdb22",
+      "posted": "2026-11-29",
+      "salary": "S$8,000 to S$13,000 a month",
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"Data Scientist\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "mcf-46c2c050e9211cab3bbef8c919c4f0a0",
+      "title": "AI / ML Engineer",
+      "company": "FRACTAL TECHNOLOGIES PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/ai-ml-engineer-fractal-technologies-46c2c050e9211cab3bbef8c919c4f0a0",
+      "posted": "2026-11-29",
+      "salary": "S$7,500 to S$8,500 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\" and \"ML\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "mcf-b076cdb4c8ab64f6857a6354bfa25475",
+      "title": "Senior Reconciliation Business Analyst – Reconciliation, Automation & AI Enablement",
+      "company": "OVERSEA-CHINESE BANKING CORPORATION LIMITED",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-reconciliation-business-analyst-%E2%80%93-reconciliation-automation-ai-enablement-oversea-chinese-banking-corporation-b076cdb4c8ab64f6857a6354bfa25475",
+      "posted": "2026-11-29",
+      "salary": "S$6,000 to S$12,000 a month",
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4452922639",
+      "title": "Data Science Developer Intern SAP Business AI Singapore",
+      "company": "SAP",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4452922639/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4495076600",
+      "title": "[IMDA Internship Programme 2027] Trust Technologies and AI Initiatives (January - June)",
+      "company": "IMDA",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495076600/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4449872661",
+      "title": "AI & Analytics Intern, Financial Management (Jan - Jun 2027)",
+      "company": "Temasek",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4449872661/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4449874516",
+      "title": "RPA & GenAI Automation Intern, Operations (Jan - Jun 2027)",
+      "company": "Temasek",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4449874516/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"GenAI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4469651004",
+      "title": "AI Engineering Intern",
+      "company": "Zurich Insurance",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4469651004/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4494214251",
+      "title": "GFIT Intern, Generative AI and Application Modernization",
+      "company": "Seagate Technology",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4494214251/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"Generative\" and \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4495325784",
+      "title": "Data Scientist - Trust & Safety",
+      "company": "TikTok",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495325784/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Data Scientist\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4460278765",
+      "title": "DATA SCIENTIST",
+      "company": "Micron Technology",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4460278765/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"DATA SCIENTIST\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4495080110",
+      "title": "PhD Research Associate (Industry PhD Program) - Artificial Intelligence, SAP Labs Singapore",
+      "company": "SAP",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495080110/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"Artificial Intelligence\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4495290465",
+      "title": "Research Fellow (Computer Vision/Machine Learning)",
+      "company": "Nanyang Technological University Singapore",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495290465/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Computer Vision\" and \"Machine Learning\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4495072870",
+      "title": "[IMDA Internship Programme 2027] Physical AI Enterprise Adoption Accelerator Toolkit (January - June)",
+      "company": "IMDA",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495072870/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4495260442",
+      "title": "Research Associate (Industrial AI)",
+      "company": "Nanyang Technological University Singapore",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4495260442/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4293362904",
+      "title": "AVP, Innovation & Research (IR), Innovation Group",
+      "company": "UOB",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4293362904/",
+      "posted": null,
+      "salary": null,
+      "track": "Innovation",
+      "level": "Not stated",
+      "why": "title has \"Innovation\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
+    {
+      "id": "li-4494946606",
+      "title": "Machine Learning Engineer (Payment & Risk) - Global Payment - Singapore",
+      "company": "ByteDance",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/comm/jobs/view/4494946606/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\"",
+      "first_seen": "2026-11-30T06:08:48+08:00",
+      "last_seen": "2026-11-30T06:08:48+08:00"
+    },
     {
       "id": "mcf-ed06d618d11eea67043caeeb02c86002",
       "title": "Junior AI / ML Engineer #10481",
@@ -26,7 +326,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-b5d9dfe8643f9abb52f812081f73869b",
@@ -41,7 +341,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-e681ab44a236b156e28e074996b66422",
@@ -56,7 +356,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4495020555",
@@ -71,7 +371,7 @@
       "level": "Entry",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4495029156",
@@ -86,7 +386,7 @@
       "level": "Entry",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486717069",
@@ -101,7 +401,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4495287503",
@@ -116,7 +416,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"LLM\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4485588563",
@@ -131,7 +431,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4495045553",
@@ -146,7 +446,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4495020554",
@@ -161,7 +461,7 @@
       "level": "Entry",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4495012836",
@@ -176,7 +476,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494339442",
@@ -191,7 +491,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494346148",
@@ -206,7 +506,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4487702874",
@@ -221,7 +521,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4493843184",
@@ -236,7 +536,7 @@
       "level": "Entry",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4493994074",
@@ -251,7 +551,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494489444",
@@ -266,7 +566,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-29T06:11:53+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-8a4c008e3df9eb95717a17ab4406f2bb",
@@ -281,7 +581,7 @@
       "level": "Senior",
       "why": "title has \"Artificial Intelligence\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-33fc5034bbab00c8ebd37ae0b508ace1",
@@ -296,7 +596,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-22731c98875a7047f90d4a8a451932f4",
@@ -311,7 +611,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-502ba700270d90d59a4a88b5ed8f6cb3",
@@ -326,7 +626,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-2dc94577911edd54c45a9a43dc2b5e98",
@@ -341,7 +641,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-ffad7bdaf0b7604d252994199a1d0763",
@@ -356,7 +656,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"Generative\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-2e510b97fe562521520307ac1cd06848",
@@ -371,7 +671,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\" and \"ML\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-4a1f65f615f7e979518727b9990560a2",
@@ -386,7 +686,7 @@
       "level": "Not stated",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-b198662ac2caa6f9d2aaad2cef57e32a",
@@ -431,7 +731,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-f20f770cbff9e35910775074b1339929",
@@ -446,7 +746,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-41f80ab8319ca2e3b0f5f72319b421ae",
@@ -461,7 +761,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-59a58c971d22c629ddfbdd1760fdc881",
@@ -476,7 +776,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-cbd0a384ddc70aa1998cb96ff253fe9d",
@@ -491,7 +791,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-9aa35365b7bbe4688b512f0c7fe66593",
@@ -506,7 +806,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-6b534b2ed330bec1445fe1498fc1e491",
@@ -521,7 +821,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-38fe63a5065e927799c78e890cebeb69",
@@ -536,7 +836,7 @@
       "level": "Not stated",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-f984f18a52294eeef66ac5e927b36d10",
@@ -551,7 +851,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-6598dd96cc4fda1c27db8f2ed727f586",
@@ -566,7 +866,7 @@
       "level": "Not stated",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-3309140dee3f713cd33a349d8e01ae2f",
@@ -581,7 +881,7 @@
       "level": "Mid",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-e97cd603f1605fe3013f8015c752655a",
@@ -596,7 +896,7 @@
       "level": "Mid",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-c5ccf605226b9593ac9a5ba04702e788",
@@ -611,7 +911,7 @@
       "level": "Senior",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4493419104",
@@ -626,7 +926,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4435390728",
@@ -641,7 +941,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4493411395",
@@ -656,7 +956,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4493088662",
@@ -671,7 +971,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494984610",
@@ -686,7 +986,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494321448",
@@ -701,7 +1001,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494776193",
@@ -716,7 +1016,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494955309",
@@ -731,7 +1031,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494952202",
@@ -746,7 +1046,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494630164",
@@ -761,7 +1061,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-28T06:09:58+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-803516b5ec21858bc46c6c6cc63bdf89",
@@ -776,7 +1076,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-18234616fb3dcff5553d39560ce25f22",
@@ -806,7 +1106,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-080db3e52248bcb472463258495c0447",
@@ -851,7 +1151,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-7f67388edbeb5a094f0a17525da03f98",
@@ -1301,7 +1601,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-14a914bb548e9e903dbfbd719f8f2d4a",
@@ -1346,7 +1646,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"Generative\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-b1cc9120438d019390a88cad1cd916d2",
@@ -1361,7 +1661,7 @@
       "level": "Not stated",
       "why": "title has \"Generative\" and \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-8d4575292b28ff8b4545e09f267a62bf",
@@ -1376,7 +1676,7 @@
       "level": "Not stated",
       "why": "title has \"Generative\" and \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-38bcd6806cfab3d91bc761c1fa524faf",
@@ -1391,7 +1691,7 @@
       "level": "Mid",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-76c085688bc72b4deb0079479ca61943",
@@ -1586,7 +1886,7 @@
       "level": "Entry",
       "why": "title has \"Artificial Intelligence\" and \"Innovation\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494316847",
@@ -1601,7 +1901,7 @@
       "level": "Entry",
       "why": "title has \"Artificial Intelligence\" and \"Innovation\"",
       "first_seen": "2026-11-27T06:09:42+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4494724444",
@@ -6851,7 +7151,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-11-17T06:09:00+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4475048736",
@@ -7676,7 +7976,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-14T06:11:59+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4489001397",
@@ -10391,7 +10691,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-08T06:08:27+08:00",
-      "last_seen": "2026-11-10T06:09:29+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486968378",
@@ -10721,7 +11021,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-07T06:09:03+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-62fecd2393681cfbd3df29d91cd569f5",
@@ -10946,7 +11246,7 @@
       "level": "Entry",
       "why": "title has \"Generative\"",
       "first_seen": "2026-11-07T06:09:03+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486598543",
@@ -11741,7 +12041,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-06T06:09:51+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486335843",
@@ -11801,7 +12101,7 @@
       "level": "Not stated",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-06T06:09:51+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486363451",
@@ -11846,7 +12146,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-06T06:09:51+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4475671870",
@@ -11861,7 +12161,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-06T06:09:51+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4484352659",
@@ -11876,7 +12176,7 @@
       "level": "Entry",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-06T06:09:51+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4485476394",
@@ -11891,7 +12191,7 @@
       "level": "Entry",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-06T06:09:51+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4460326552",
@@ -12326,7 +12626,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "gh-anthropic-5424312008",
@@ -12341,7 +12641,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486160718",
@@ -12356,7 +12656,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4486153857",
@@ -12386,7 +12686,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4476450837",
@@ -12431,7 +12731,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-b5578b8214c352673cb0e4e7c815eb9f",
@@ -13916,7 +14216,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\" and \"AI\"",
       "first_seen": "2026-11-02T06:09:01+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-64f4119c051a5dcc0c55c8bfd19eb277",
@@ -15281,7 +15581,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-10-30T06:12:08+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "li-4484299605",
@@ -16196,7 +16496,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-10-28T06:09:36+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-f0756bf0e033a0bda962499918848818",
@@ -16436,7 +16736,7 @@
       "level": "Senior",
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-10-28T06:09:36+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-510f6dba5f44af967deb3a914a1d9723",
@@ -16796,7 +17096,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-10-27T06:09:15+08:00",
-      "last_seen": "2026-11-29T06:11:53+08:00"
+      "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
       "id": "mcf-d3fa47b4177a3b43ecbbc435061be67a",
