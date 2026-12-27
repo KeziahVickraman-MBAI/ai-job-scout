@@ -3,7 +3,7 @@
     "title": "AI and Innovation Job Scout",
     "focus": "AI and innovation roles in Singapore for business graduates",
     "schedule": "Every day at 6:07 AM, Singapore time",
-    "updated_at": "2026-12-27T06:09:30+08:00",
+    "updated_at": "2026-12-28T06:09:04+08:00",
     "card": {
       "job": "Find new AI and innovation job posts in Singapore each morning and list them here",
       "trigger": "Schedule: every day at 6:07 AM, Singapore time",
@@ -13,6 +13,186 @@
     }
   },
   "jobs": [
+    {
+      "id": "mcf-96ee7c6ec7f5b61df3756ca2de47890a",
+      "title": "Data Scientist/Engineer",
+      "company": "KEWMANN PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-scientistengineer-kewmann-96ee7c6ec7f5b61df3756ca2de47890a",
+      "posted": "2026-12-27",
+      "salary": "S$3,000 to S$6,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Data Scientist\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4505252968",
+      "title": "Machine Learning Engineer (Payment & Risk) - Global Payment - Singapore",
+      "company": "ByteDance",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4505252968/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4504284484",
+      "title": "Forward Deployed AI Engineer | GenAI & Systems Integration",
+      "company": "Randstad Singapore",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4504284484/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\" and \"GenAI\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4495774711",
+      "title": "Senior AI Researcher",
+      "company": "Cargill",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4495774711/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4497174968",
+      "title": "Vice President, GenAI Data Scientist, Innovation Group",
+      "company": "UOB",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4497174968/",
+      "posted": null,
+      "salary": null,
+      "track": "AI and innovation",
+      "level": "Senior",
+      "why": "title has \"GenAI\" and \"Data Scientist\" and \"Innovation\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4495463659",
+      "title": "Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)",
+      "company": "Motional",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4495463659/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"Machine Learning\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4504994963",
+      "title": "Research Scientist Intern - Risk Control Vertical LLM Foundation and Agent - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "company": "TikTok",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4504994963/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"LLM\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4505209646",
+      "title": "AI Project Manager (Professional Generated Content) - AI Data Service Operations",
+      "company": "TikTok",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4505209646/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Mid",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4439032270",
+      "title": "AI Scientist - Manufacturing Knowledge Management",
+      "company": "A*STAR - Agency for Science, Technology and Research",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4439032270/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4464339925",
+      "title": "Scientist, Centre for Frontier AI Research, IAIC",
+      "company": "A*STAR - Agency for Science, Technology and Research",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4464339925/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4498148302",
+      "title": "Research Fellow, LLM (School of Computing)",
+      "company": "National University of Singapore",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4498148302/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"LLM\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
+    {
+      "id": "li-4449761047",
+      "title": "AI Product Manager Project Intern (TikTok LIVE-Platform)- 2026 Start",
+      "company": "TikTok",
+      "location": "Singapore",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4449761047/",
+      "posted": null,
+      "salary": null,
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-28T06:09:04+08:00",
+      "last_seen": "2026-12-28T06:09:04+08:00"
+    },
     {
       "id": "mcf-68586821bc9076a34bfe11717c3c9c77",
       "title": "AI Cloud Platform Engineer | Kubernetes & ML Infrastructure",
@@ -26,7 +206,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-12-27T06:09:30+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-493e68d5425254fd332bd93dbe9aea01",
@@ -41,7 +221,7 @@
       "level": "Mid",
       "why": "title has \"AI\" and \"Data Scientist\"",
       "first_seen": "2026-12-27T06:09:30+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-a2aa695eabfd9c5237afaca0bc3b7877",
@@ -56,7 +236,7 @@
       "level": "Senior",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-12-27T06:09:30+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4506302597",
@@ -71,7 +251,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-12-27T06:09:30+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4480766757",
@@ -86,7 +266,7 @@
       "level": "Senior",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-27T06:09:30+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504914064",
@@ -101,7 +281,7 @@
       "level": "Mid",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-27T06:09:30+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-612436bc2a730264ca93909f39d14abd",
@@ -116,7 +296,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-95e44873f7e6018c453c28b06e537b6e",
@@ -131,7 +311,7 @@
       "level": "Not stated",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504962510",
@@ -146,7 +326,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504698738",
@@ -161,7 +341,7 @@
       "level": "Entry",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504907383",
@@ -176,7 +356,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504695873",
@@ -191,7 +371,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4505920805",
@@ -206,7 +386,7 @@
       "level": "Senior",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504915075",
@@ -221,7 +401,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504697867",
@@ -236,7 +416,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4504906448",
@@ -251,7 +431,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4503545027",
@@ -266,7 +446,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4505145920",
@@ -281,7 +461,7 @@
       "level": "Senior",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4505173632",
@@ -296,7 +476,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-26T06:09:28+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-d44ac1f655a4ebb5f237b3309c4afb76",
@@ -311,7 +491,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-0f440c2a71603d02891ae5d83b21069a",
@@ -326,7 +506,7 @@
       "level": "Senior",
       "why": "title has \"ML\" and \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-83eb7c1eadd5d0733fc7bf1eebe4b240",
@@ -341,7 +521,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-643fd52583149a64b366a13e3d601c81",
@@ -356,7 +536,7 @@
       "level": "Senior",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-fc7a3bc002608cab7d2f4230a3a5fc9b",
@@ -371,7 +551,7 @@
       "level": "Senior",
       "why": "title has \"AI\" and \"LLM\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-5284b5bb01645ccf96fbf890279bafe0",
@@ -386,7 +566,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-78149031ae18aa63899ff3a4780ae310",
@@ -401,7 +581,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"Deep Learning\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-93b67bb243712ebbeb14b6ff154710e5",
@@ -416,7 +596,7 @@
       "level": "Not stated",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-76d25bb62c7ef2aedc12cce81059ed50",
@@ -431,7 +611,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\" and \"Machine Learning\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-9cb1d158ff71ca6117124b01934c6067",
@@ -446,7 +626,7 @@
       "level": "Senior",
       "why": "title has \"ML\" and \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-9745c3a7efc033f41ebea4a94625b159",
@@ -461,7 +641,7 @@
       "level": "Not stated",
       "why": "title has \"ML\" and \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-14e7cb0fdcedfc546e2091ece064cea4",
@@ -476,7 +656,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-980571e5c406967719d721ec8a7d1794",
@@ -506,7 +686,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-950f1e9080b6f1e329175b0577ef5722",
@@ -521,7 +701,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"LLM\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-2ebe2179e959f6b8c2bc99d4f691334b",
@@ -536,7 +716,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-466ca0a7f777ef22cfea098d0655bc13",
@@ -551,7 +731,7 @@
       "level": "Not stated",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-ea137ce6cefc984fff2cab4dd056ce80",
@@ -566,7 +746,7 @@
       "level": "Senior",
       "why": "title has \"Innovation\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-870113b29920dfb707718d1e242c3167",
@@ -596,7 +776,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-25T06:09:01+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4496206892",
@@ -791,7 +971,7 @@
       "level": "Entry",
       "why": "title has \"AI\" and \"Machine Learning\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-f50ab29a8dca4242da4e38c8e92b38cd",
@@ -821,7 +1001,7 @@
       "level": "Mid",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-aa558e2cdc72fc0e58a66a8458633d24",
@@ -836,7 +1016,7 @@
       "level": "Senior",
       "why": "title has \"AI\" and \"Generative\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-a3184666bea187c2bf56c3c4f03f9eae",
@@ -866,7 +1046,7 @@
       "level": "Senior",
       "why": "title has \"AI\" and \"Generative\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-c3959c44cc1986c42401b3458f21cbb6",
@@ -956,7 +1136,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-de274e1d6192cf82c660dab9dfa5d6eb",
@@ -971,7 +1151,7 @@
       "level": "Not stated",
       "why": "title has \"Generative\" and \"AI\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-a91f340164b9c9b1b7837a8e5f6a130c",
@@ -986,7 +1166,7 @@
       "level": "Not stated",
       "why": "title has \"AI\" and \"Generative\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-c63d84e6f76fa2a52d14531ce2a389ec",
@@ -1001,7 +1181,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-6afbb560f9918ddbd0b97c58a412a0f3",
@@ -1016,7 +1196,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-ea421edc88227f791c6d047349a2368b",
@@ -1031,7 +1211,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-24T06:09:32+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-0fa29e806b0a0eec3310654d247d4451",
@@ -3956,7 +4136,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-18T06:09:42+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-02fd45049a6f9f61fd59346ba6c33564",
@@ -5651,7 +5831,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-15T06:09:12+08:00",
-      "last_seen": "2026-12-23T06:09:12+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-29f40d61b9e56557a211593f4be1c504",
@@ -6476,7 +6656,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:10:14+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4500255683",
@@ -8981,7 +9161,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\" and \"AI\"",
       "first_seen": "2026-12-07T06:10:05+08:00",
-      "last_seen": "2026-12-09T06:09:53+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4497396200",
@@ -9176,7 +9356,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-07T06:10:05+08:00",
-      "last_seen": "2026-12-09T06:09:53+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4405637234",
@@ -9296,7 +9476,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-06T06:09:51+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4498155195",
@@ -9311,7 +9491,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-06T06:09:51+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4492589201",
@@ -9326,7 +9506,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-12-06T06:09:51+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4467097281",
@@ -9701,7 +9881,7 @@
       "level": "Entry",
       "why": "title has \"Generative\" and \"AI\"",
       "first_seen": "2026-12-05T06:10:04+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4498104003",
@@ -9776,7 +9956,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-05T06:10:04+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4447911220",
@@ -10256,7 +10436,7 @@
       "level": "Entry",
       "why": "title has \"AI\" and \"Data Scientist\"",
       "first_seen": "2026-12-04T06:10:07+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4496269230",
@@ -14756,7 +14936,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-25T06:09:00+08:00",
-      "last_seen": "2026-11-26T06:09:21+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-ef5e8cdc5bacca952ba384f951ed884a",
@@ -15146,7 +15326,7 @@
       "level": "Not stated",
       "why": "title has \"Emerging Tech\"",
       "first_seen": "2026-11-25T06:09:00+08:00",
-      "last_seen": "2026-11-25T06:09:00+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4476294500",
@@ -20096,7 +20276,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-14T06:11:59+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4489001397",
@@ -20126,7 +20306,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-11-14T06:11:59+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4488677731",
@@ -20801,7 +20981,7 @@
       "level": "Entry",
       "why": "title has \"Venture\"",
       "first_seen": "2026-11-13T06:10:36+08:00",
-      "last_seen": "2026-12-08T06:09:50+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4488681823",
@@ -21029,126 +21209,6 @@
       "last_seen": "2026-12-17T06:09:36+08:00"
     },
     {
-      "id": "mcf-fcdfeff8b33805a33508ada5bfd63cda",
-      "title": "Full-Time Lecturer (Computer Science/Artificial Intelligence)",
-      "company": "PSB ACADEMY PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/education-training/full-time-lecturer-psb-academy-fcdfeff8b33805a33508ada5bfd63cda",
-      "posted": "2026-11-11",
-      "salary": "S$4,300 to S$7,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Artificial Intelligence\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-6fd548c95837f0921f58e3329e20e926",
-      "title": "Artificial Intelligence Specialist",
-      "company": "INVENTIVO PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/artificial-intelligence-specialist-inventivo-6fd548c95837f0921f58e3329e20e926",
-      "posted": "2026-11-11",
-      "salary": "S$9,000 to S$13,500 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Artificial Intelligence\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-096d732c7ba18435a685f8a6c8aeb6c2",
-      "title": "Artificial Intelligence Specialist",
-      "company": "INVENTIVO PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/artificial-intelligence-specialist-inventivo-096d732c7ba18435a685f8a6c8aeb6c2",
-      "posted": "2026-11-11",
-      "salary": "S$6,000 to S$9,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Artificial Intelligence\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-4888dbc875f1f499eae8c97996753168",
-      "title": "AI Governance Specialist",
-      "company": "PERSOL SINGAPORE PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/ai-governance-specialist-persol-singapore-4888dbc875f1f499eae8c97996753168",
-      "posted": "2026-11-11",
-      "salary": "S$8,000 to S$10,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-d227cdb491df4211b1a6448d16f92d7f",
-      "title": "AI Team Lead",
-      "company": "ALLEN & GLEDHILL LLP",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-team-lead-allen-gledhill-d227cdb491df4211b1a6448d16f92d7f",
-      "posted": "2026-11-11",
-      "salary": "S$8,000 to S$10,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-706f34c476195a30aa3a4972aaf48282",
-      "title": "Data Scientist / Machine Learning Engineer",
-      "company": "TALENTSIS PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/data-scientist-machine-learning-engineer-talentsis-706f34c476195a30aa3a4972aaf48282",
-      "posted": "2026-11-11",
-      "salary": "S$5,700 to S$8,300 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Data Scientist\" and \"Machine Learning\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-90dd17c838cc7d2b67cfb4d0a67f8895",
-      "title": "Senior Software Engineer, Machine Learning, TPU Workload Optimization - Singapore",
-      "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-software-engineer-machine-learning-tpu-workload-optimization-singapore-google-asia-pacific-90dd17c838cc7d2b67cfb4d0a67f8895",
-      "posted": "2026-11-11",
-      "salary": "S$11,000 to S$22,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"Machine Learning\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-8ee4b0f42a69271ca42aee0cb57c7515",
-      "title": "AI Lead",
-      "company": "RANDSTAD PTE. LIMITED",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-lead-randstad-8ee4b0f42a69271ca42aee0cb57c7515",
-      "posted": "2026-11-11",
-      "salary": "S$6,500 to S$9,500 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
       "id": "mcf-43560d30bb81cc759cdd83fb1d284f07",
       "title": "Senior Computer Vision/ML Manager (DSC/TE/VIBU)",
       "company": "ST ENGINEERING ADVANCED NETWORKS & SENSORS PTE. LTD.",
@@ -21162,111 +21222,6 @@
       "why": "title has \"Computer Vision\" and \"ML\"",
       "first_seen": "2026-11-12T06:10:48+08:00",
       "last_seen": "2026-12-10T06:08:05+08:00"
-    },
-    {
-      "id": "mcf-b024bbb29805f1a81b2e40c43357ba8b",
-      "title": "AI Application Consultant and Engineer (Generative AI & Agentic AI)(Japanese Speaking)",
-      "company": "ABEAM CONSULTING (SINGAPORE) PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-application-consultant-engineer-abeam-consulting-b024bbb29805f1a81b2e40c43357ba8b",
-      "posted": "2026-11-11",
-      "salary": "S$8,000 to S$12,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\" and \"Generative\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-af693c6793a70896369806aef740973d",
-      "title": "Senior AI Analyst",
-      "company": "STAFFKING PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/senior-ai-analyst-staffking-af693c6793a70896369806aef740973d",
-      "posted": "2026-11-11",
-      "salary": "S$8,500 to S$10,500 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-9e84364e7db9e5106a6e5f773c85fb57",
-      "title": "Senior AI Engineer",
-      "company": "ALLEN & GLEDHILL LLP",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ai-engineer-allen-gledhill-9e84364e7db9e5106a6e5f773c85fb57",
-      "posted": "2026-11-11",
-      "salary": "S$5,000 to S$7,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-e4dbbaab7ba1f1095a0a84299e2cb198",
-      "title": "AI Engineering / Consultant / Senior Specialist (Based in Singapore)",
-      "company": "ABEAM CONSULTING (SINGAPORE) PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-engineering-consultant-senior-specialist-abeam-consulting-e4dbbaab7ba1f1095a0a84299e2cb198",
-      "posted": "2026-11-11",
-      "salary": "S$6,000 to S$8,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-31de354ae7ef0ab108af54605726eb61",
-      "title": "Senior Full Stack Engineer (AI-Enabled Solutions)",
-      "company": "SAGL CONSULTING PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-full-stack-engineer-sagl-consulting-31de354ae7ef0ab108af54605726eb61",
-      "posted": "2026-11-11",
-      "salary": "S$9,000 to S$12,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-d00924488d8772f1074ec169884dedd2",
-      "title": "AI NLP Engineer – GenAI, NLP & Healthcare AI",
-      "company": "BEATHCHAPMAN (PTE. LTD.)",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-nlp-engineer-%E2%80%93-genai-nlp-healthcare-ai-beathchapman-d00924488d8772f1074ec169884dedd2",
-      "posted": "2026-11-11",
-      "salary": "S$12,000 to S$15,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\" and \"NLP\" and \"GenAI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-3e92f33b1f2b10ba1c53c41cf869df7b",
-      "title": "Senior AI Engineer / Forward-Deployed Solutions Engineer",
-      "company": "SAGL CONSULTING PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ai-engineer-forward-deployed-solutions-engineer-sagl-consulting-3e92f33b1f2b10ba1c53c41cf869df7b",
-      "posted": "2026-11-11",
-      "salary": "S$1,000 to S$13,500 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
     },
     {
       "id": "li-4487473448",
@@ -21476,7 +21431,7 @@
       "level": "Senior",
       "why": "title has \"GenAI\"",
       "first_seen": "2026-11-12T06:10:48+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4488602731",
@@ -21494,21 +21449,6 @@
       "last_seen": "2026-11-14T06:11:59+08:00"
     },
     {
-      "id": "mcf-2bd6993b1bc3f80656012b74c67557a2",
-      "title": "AI Solution Architect",
-      "company": "PANASONIC R&D CENTER SINGAPORE",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/ai-solution-architect-panasonic-rd-center-singapore-2bd6993b1bc3f80656012b74c67557a2",
-      "posted": "2026-11-10",
-      "salary": "S$4,600 to S$6,500 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
       "id": "mcf-e5ff24a99057553a34777053d0a0a367",
       "title": "AI/ML Solution Specialist (Banking, 1-year renewable contract)",
       "company": "EVOLUTION RECRUITMENT SOLUTIONS PTE. LTD.",
@@ -21522,21 +21462,6 @@
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-11-11T06:15:49+08:00",
       "last_seen": "2026-12-14T06:09:55+08:00"
-    },
-    {
-      "id": "mcf-3d7789f6213a5ec8bb2c5cc9cdaed323",
-      "title": "AI Architect Delivery Lead (Senior Manager) / Technology Consulting",
-      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/consulting/ai-architect-delivery-lead-technology-consulting-ernst-young-advisory-3d7789f6213a5ec8bb2c5cc9cdaed323",
-      "posted": "2026-11-10",
-      "salary": "S$12,000 to S$21,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
     },
     {
       "id": "mcf-5fb6e63c6bd3957926df7e0b43bea32a",
@@ -21554,36 +21479,6 @@
       "last_seen": "2026-12-15T06:09:12+08:00"
     },
     {
-      "id": "mcf-33da64f20ce84ebc8e66bf0176f7a312",
-      "title": "Generative AI (GenAI) Lead",
-      "company": "CAPGEMINI SINGAPORE  PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/banking-finance/generative-ai-lead-capgemini-singapore-33da64f20ce84ebc8e66bf0176f7a312",
-      "posted": "2026-11-10",
-      "salary": "S$12,000 to S$25,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"Generative\" and \"AI\" and \"GenAI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-6c87bf42ae3ac9997183881be938e44d",
-      "title": "Senior Full Stack Developer (C#/.NET & Azure AI)",
-      "company": "U3 INFOTECH PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/consulting/senior-full-stack-developer-u3-infotech-6c87bf42ae3ac9997183881be938e44d",
-      "posted": "2026-11-10",
-      "salary": "S$6,000 to S$10,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
       "id": "mcf-a32764dc35845c6452c3bad2f2b663ae",
       "title": "Director Gen AI Lead Singapore",
       "company": "CAPGEMINI SINGAPORE  PTE. LTD.",
@@ -21597,51 +21492,6 @@
       "why": "title has \"AI\"",
       "first_seen": "2026-11-11T06:15:49+08:00",
       "last_seen": "2026-12-23T06:09:12+08:00"
-    },
-    {
-      "id": "mcf-cc1e5cefd8d5076009b4b1094942ef84",
-      "title": "Senior AI Engineer",
-      "company": "NANYANG TECH PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ai-engineer-nanyang-tech-cc1e5cefd8d5076009b4b1094942ef84",
-      "posted": "2026-11-10",
-      "salary": "S$10,000 to S$13,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-03878c6eae047ec3baa25c9e77324e5f",
-      "title": "Cloud and AI Engineer (Banking MNC)",
-      "company": "ADECCO PERSONNEL PTE LTD",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/cloud-ai-engineer-adecco-personnel-03878c6eae047ec3baa25c9e77324e5f",
-      "posted": "2026-11-10",
-      "salary": "S$7,000 to S$9,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "mcf-b22f512a79a72c95213be9f151875f70",
-      "title": "Senior AI Specialist",
-      "company": "FLINTEX CONSULTING PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ai-specialist-flintex-consulting-b22f512a79a72c95213be9f151875f70",
-      "posted": "2026-11-10",
-      "salary": "S$8,000 to S$9,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-11T06:15:49+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
     },
     {
       "id": "mcf-aedf1d8656ce28d257387151808630bc",
@@ -21779,36 +21629,6 @@
       "last_seen": "2026-11-25T06:09:00+08:00"
     },
     {
-      "id": "li-4487614670",
-      "title": "AI Agent Operations Specialist (Model Data Operations) - TikTok Platform Safety",
-      "company": "TikTok",
-      "location": "Singapore",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4487614670/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-10T06:09:29+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "li-4479373269",
-      "title": "GenAI Forward Deployed Engineer, Google Cloud (English, Korean)",
-      "company": "Google",
-      "location": "Singapore",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4479373269/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"GenAI\"",
-      "first_seen": "2026-11-10T06:09:29+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
       "id": "li-4480501555",
       "title": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
       "company": "Binance",
@@ -21824,21 +21644,6 @@
       "last_seen": "2026-12-25T06:09:01+08:00"
     },
     {
-      "id": "li-4460989184",
-      "title": "AI Engineer",
-      "company": "Micron Technology",
-      "location": "Singapore",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4460989184/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-10T06:09:29+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
       "id": "li-4470302473",
       "title": "Financial Enterprise Data Scientist",
       "company": "LSEG",
@@ -21852,21 +21657,6 @@
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-11-10T06:09:29+08:00",
       "last_seen": "2026-12-25T06:09:01+08:00"
-    },
-    {
-      "id": "li-4486637681",
-      "title": "Lead AI Engineer",
-      "company": "SATS Ltd.",
-      "location": "Singapore",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4486637681/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-10T06:09:29+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
     },
     {
       "id": "li-4461655839",
@@ -21912,36 +21702,6 @@
       "why": "title has \"AI\"",
       "first_seen": "2026-11-10T06:09:29+08:00",
       "last_seen": "2026-12-15T06:09:12+08:00"
-    },
-    {
-      "id": "li-4487642618",
-      "title": "Tencent Cloud - Principal Engineer, Data+AI Infrastructure (Big Data Platform, Singapore)",
-      "company": "Tencent",
-      "location": "Singapore",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4487642618/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-10T06:09:29+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
-      "id": "li-4487670439",
-      "title": "Software Engineer (AI)",
-      "company": "ScienTec Consulting Pte. Ltd.",
-      "location": "Singapore",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4487670439/",
-      "posted": null,
-      "salary": null,
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-11-10T06:09:29+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
     },
     {
       "id": "li-4488152058",
@@ -22046,7 +21806,7 @@
       "level": "Entry",
       "why": "title has \"Machine Learning\"",
       "first_seen": "2026-11-07T06:09:03+08:00",
-      "last_seen": "2026-12-09T06:09:53+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4485594221",
@@ -22331,7 +22091,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "gh-anthropic-5424312008",
@@ -22346,7 +22106,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:09:29+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4486160718",
@@ -23174,21 +22934,6 @@
       "last_seen": "2026-11-30T06:08:48+08:00"
     },
     {
-      "id": "mcf-3959f47acb62b3c795325c8ee577a2d3",
-      "title": "Full Stack Engineer - Python (AI Platform)",
-      "company": "ARGYLL SCOTT CONSULTING PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/full-stack-engineer-python-argyll-scott-consulting-3959f47acb62b3c795325c8ee577a2d3",
-      "posted": "2026-10-27",
-      "salary": "S$7,500 to S$12,500 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-28T06:09:36+08:00",
-      "last_seen": "2026-11-12T06:10:48+08:00"
-    },
-    {
       "id": "mcf-b59406d78d3acef988f60669846c7441",
       "title": "Innovation Lead",
       "company": "DOCTOR WORLD PTE. LTD.",
@@ -23216,7 +22961,7 @@
       "level": "Senior",
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-10-28T06:09:36+08:00",
-      "last_seen": "2026-12-27T06:09:30+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "mcf-4d17117f303b851676c73557f99c8fbd",
@@ -23756,7 +23501,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-10-21T14:50:08+08:00",
-      "last_seen": "2026-12-07T06:10:05+08:00"
+      "last_seen": "2026-12-28T06:09:04+08:00"
     },
     {
       "id": "li-4480704302",
